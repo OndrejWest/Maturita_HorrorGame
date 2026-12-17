@@ -353,7 +353,7 @@ Transform:
   m_GameObject: {fileID: 24038890}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -9.90029, y: 0.9, z: -23.64}
+  m_LocalPosition: {x: -6.71, y: 0.9, z: -26.99}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -705,6 +705,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d2b2b5a61f0761d40b56ebb2504a64f7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  emmiter: {fileID: 1041417603}
   grabAction: {fileID: -7909189084383428941, guid: 3a05b83159220674baae1876327e8369, type: 3}
   scrollAction: {fileID: 2748185252427600730, guid: 3a05b83159220674baae1876327e8369, type: 3}
   throwAction: {fileID: 1227432710632069309, guid: 3a05b83159220674baae1876327e8369, type: 3}
@@ -1254,7 +1255,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f1bd4e7e6cde75e4fbc646ae739314f6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  targetTag: Goal
+  targetTag: Goal1
   master: {fileID: 2003870664}
 --- !u!65 &1810922048
 BoxCollider:
@@ -1349,7 +1350,7 @@ GameObject:
   - component: {fileID: 1895777408}
   m_Layer: 8
   m_Name: Goal (1)
-  m_TagString: Goal
+  m_TagString: Goal1
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1468,7 +1469,7 @@ Transform:
   m_GameObject: {fileID: 1895777407}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -6.75, y: 0.9, z: -23.64}
+  m_LocalPosition: {x: -16.07, y: 0.9, z: -40.3}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

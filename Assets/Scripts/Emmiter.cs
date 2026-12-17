@@ -5,7 +5,8 @@ public class Emmiter : MonoBehaviour
 {
     public Collider Area;   
     public GameObject Goal;
-    private string currentTagName = "Goal";
+    private string[] currentTagName = { "Goal", "Goal1" };
+    private int NextTagName = 0;
 
     public bool isActive = true;
     public AudioSource audioSource;
@@ -19,6 +20,7 @@ public class Emmiter : MonoBehaviour
     {
         FindGoalObject();
         audioSource = GetComponent<AudioSource>();
+
     }
 
     void Update()
@@ -40,22 +42,19 @@ public class Emmiter : MonoBehaviour
         }
     }
 
-    public void UpdateTargetGoal(string newTag)
+    public string GetCurrentTag()
     {
-        
-
-        currentTagName = newTag;
-        if (currentTagName == "Goal5")
-        {
-            Debug.Log("Still tracking Goal4...");
-            currentTagName = "Goal4";
-        }
+        return currentTagName[NextTagName];
+    }
+    public void UpdateTargetGoal()
+    {
+        NextTagName = NextTagName + 1;
         FindGoalObject();
     }
 
     private void FindGoalObject()
     {
-        GameObject foundObject = GameObject.FindGameObjectWithTag(currentTagName);
+        GameObject foundObject = GameObject.FindGameObjectWithTag(currentTagName[NextTagName]);
 
         if (foundObject != null)
         {
@@ -64,7 +63,7 @@ public class Emmiter : MonoBehaviour
         }
         else
         {
-            Debug.LogWarning($"Could not find any GameObject with the tag: {currentTagName}");
+            Debug.LogWarning($"Could not find any GameObject with the tag: {currentTagName[NextTagName]}");
         }
     }
 

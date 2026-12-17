@@ -8,5 +8,9 @@ public class Master : MonoBehaviour
     {
         totalScore += amount;
         Debug.Log("Skóre: " + totalScore);
+        if (totalScore == 2)
+        {
+            Debug.Log("Portál otevřen");
+        }
     }
 }

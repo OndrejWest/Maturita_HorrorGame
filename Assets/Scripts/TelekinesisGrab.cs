@@ -3,6 +3,7 @@ using UnityEngine.InputSystem;
 
 public class Telekinesis : MonoBehaviour
 {
+    public Emmiter emmiter;
     //Input Actions
     public InputActionReference grabAction;
     public InputActionReference scrollAction;
@@ -12,6 +13,7 @@ public class Telekinesis : MonoBehaviour
 
     //Nastavení
     public Transform cameraTransform;
+
     public float grabDistance = 5f;
     public float holdDistance = 2.5f;
     public float minHoldDistance = 1f;
@@ -106,6 +108,14 @@ public class Telekinesis : MonoBehaviour
             heldObject.transform.Rotate(cameraTransform.up, -lookDelta.x * rotateSpeed, Space.World);
             heldObject.transform.Rotate(cameraTransform.right, lookDelta.y * rotateSpeed, Space.World);
 
+        }
+
+        if (heldObject != null && emmiter != null)
+        {
+            if (heldObject.gameObject.tag == emmiter.GetCurrentTag())
+            {
+                emmiter.UpdateTargetGoal();
+            }
         }
     }
 

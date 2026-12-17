@@ -21,5 +21,6 @@ public class KeyChecker : MonoBehaviour
                 master.AddScore(1);
             }
         }
+        
     }
 }
