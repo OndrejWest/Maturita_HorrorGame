@@ -94,7 +94,7 @@ public class PlayerMovement : MonoBehaviour
         //Nabíjení staminy
         else
         {
-            Debug.Log("Dobíjení...");
+            //Debug.Log("Dobíjení...");
             stamina += staminaRegenPerSec * Time.deltaTime;
             if (stamina > maxStamina)
             {
