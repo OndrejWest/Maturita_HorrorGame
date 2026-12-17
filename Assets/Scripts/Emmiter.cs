@@ -3,7 +3,7 @@ using UnityEngine.Audio;
 
 public class Emmiter : MonoBehaviour
 {
-    public Collider Area;   // Drag your zone/room collider here
+    public Collider Area;   
     public GameObject Goal;
     private string currentTagName = "Goal";
 
