@@ -14,10 +14,10 @@ OcclusionCullingSettings:
 RenderSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 10
-  m_Fog: 0
-  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_Fog: 1
+  m_FogColor: {r: 0.31433955, g: 0.3594026, b: 0.4490565, a: 1}
   m_FogMode: 3
-  m_FogDensity: 0.01
+  m_FogDensity: 0.043
   m_LinearFogStart: 0
   m_LinearFogEnd: 300
   m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
@@ -26,7 +26,7 @@ RenderSettings:
   m_AmbientIntensity: 1
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
-  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_SkyboxMaterial: {fileID: 10308, guid: 0000000000000000f000000000000000, type: 0}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -437,6 +437,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d2b2b5a61f0761d40b56ebb2504a64f7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  emmiter: {fileID: 0}
   grabAction: {fileID: -7909189084383428941, guid: 3a05b83159220674baae1876327e8369, type: 3}
   scrollAction: {fileID: 2748185252427600730, guid: 3a05b83159220674baae1876327e8369, type: 3}
   throwAction: {fileID: 1227432710632069309, guid: 3a05b83159220674baae1876327e8369, type: 3}
